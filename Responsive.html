@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          body {
+            font-family: Georgia,  serif;
+            background-color: #f0f4f8;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+          }
+    
+
+        .card-body {
+            display: flex;
+            background: white;
+            border-radius: 16px;
+            border: 1px solid #e0e0e0;
+            max-width: 750px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .left {
+            width: 200px;
+            padding: 1.5rem;
+            background-color: #f9f9f9;
+            border-right: 1px solid #e0e0e0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .right {
+            flex: 1;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .avatar {
+            width:100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #2D6A4F;
+        }
+
+        nav {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+         nav a {
+            text-decoration: none;
+            color:#555;
+            font-size: 13px;
+             padding: 6px 10px;
+            border-radius: 8px;
+            border: 3px solid #e0e0e0;
+            display: block;
+            text-align: center;
+        }
+
+        nav a:hover { 
+            background-color: #d8f3dc;
+            color: #2D6A4f;
+        }
+         
+        h2 {
+            font-size: 1.6rem;
+            color: #1a1a1a;
+        }
+         
+        
+        .role {
+            font-size: 0.85rem;
+            color: #2D6A4F;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-weight: bold;
+        }
+
+        .location {
+            font-size: 13px;
+            color: #888;
+        }
+
+        .bio {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        .divider {
+            border: none;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        
+        h6 {
+            font-size: 11px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 0.08cem;
+            margin-bottom: 6px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-tag {
+            font-size: 12px;
+            padding: 4px 14px;
+            background-color: #d8f3dc;
+            color: #2D6A4F;
+            border-radius: 999px;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .card-body {
+                flex-direction: column;
+            }
+            .left {
+                width: 100%;
+                border-right: none;
+                border-bottom: 1px solid #e0e0e0;
+                flex-direction: row;
+                align-items: flex-start;
+            }
+            nav {
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+            }
+
+        @media (max-width: 480px) {
+            .left {
+                flex-direction: column;
+                align-items: center;
+
+            }
+            nav {
+                justify-content: center;
+            }
+            h2 {
+                font-size: 1.3rem;
+                text-align:center;
+            }
+            .role, .location {
+                text-align: center;
+            }
+            .right {
+                align-items: center;
+            }
+            .skills {
+                justify-content: center;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="card-body">
+        <div class="left"> 
+        <img class="avatar" src="photo.png" alt="Mamatha">
+        <nav>
+        <a href="https://github.com/mgmamatha06" >githhub</a>
+        <a href="#">linkedin</a>
+        <a href="mailto:mgmamathabdvt@gmail.com">gmail</a>
+    </nav>
+    </div>
+
+    <div class="right">
+        <h2>MG MAMATHA</h2>
+        <p class="role">FRONTEND DEVELOPER</p>
+        <p class="location">Bengaluru, India</p>
+        
+
+        <hr class="divider">
+        
+    <div class="bio">
+        <p>Passionate about building clean, responsive web interfaces that work beautifully on every device. Currently learning CSS Grid, Flexbox, and media queries to create seamless user experiences.</p>
+  
+        <hr class="divider">
+
+    <div>
+            <h6>Skills</h6>
+            <div  class="skills">
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">Responsive Design</span>
+                <span class="skill-tag">Flexbox</span>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+</div>
+</body>
+</html>
